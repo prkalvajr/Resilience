@@ -1,0 +1,6 @@
+@HttpResilienceDemo.ResilientApi_HostAddress = http://localhost:5277
+
+GET {{HttpResilienceDemo.ResilientApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
